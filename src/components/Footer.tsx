@@ -331,10 +331,22 @@ export default function Footer() {
 
         {/* Bottom copyright */}
         <div className="pt-8 border-t border-white/10 flex flex-col md:flex-row items-center justify-between text-xs text-zinc-500 gap-4">
-          <div className="flex flex-col sm:flex-row items-center gap-2 sm:gap-4 text-center sm:text-left">
+          <div className="flex flex-col sm:flex-row items-center gap-2 sm:gap-4 text-center sm:text-left flex-wrap">
             <p>© {new Date().getFullYear()} BEINGBLAHBLAH. All rights reserved. Bandra Kurla Complex (BKC), Mumbai, India.</p>
             <span className="hidden sm:inline text-zinc-700">·</span>
             <p>Founded by Harshita Dagha Maisheri</p>
+            <span className="hidden sm:inline text-zinc-700">·</span>
+            <p>
+              Created by{" "}
+              <a 
+                href="https://codeorbit.cloud" 
+                target="_blank" 
+                rel="noopener noreferrer" 
+                className="text-[#d89ba4] hover:text-white underline underline-offset-2 transition-colors font-medium"
+              >
+                codeorbit.cloud
+              </a>
+            </p>
           </div>
           <div className="flex items-center space-x-5 flex-wrap justify-center sm:justify-end gap-y-2">
             <Link href="/about" className="hover:text-zinc-300 transition-colors">About Us</Link>
