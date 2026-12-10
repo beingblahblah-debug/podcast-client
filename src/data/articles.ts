@@ -60,6 +60,343 @@ export interface Article {
 export const ARTICLES: Article[] = [
   {
     "id": "top-female-podcasters-india",
+    "title": "Top 10 Female Podcasters in India You Should Follow",
+    "metaTitle": "Top Female Podcasters India: 10 Women to Follow",
+    "metaDescription": "Discover the top female podcasters India has to offer. Explore 10 inspiring women hosting conversations on business, lifestyle, leadership and more.",
+    "ogTitle": "Top Female Podcasters India: 10 Women to Follow",
+    "ogDescription": "Discover the top female podcasters India has to offer. Explore 10 inspiring women hosting conversations on business, lifestyle, leadership and more.",
+    "category": "Podcasting & Creator Leadership",
+    "date": "December 10, 2026",
+    "readTime": "11 min read",
+    "featured": true,
+    "excerpt": "Discover the top female podcasters India has to offer. Explore 10 inspiring women hosting conversations on business, lifestyle, leadership and more.",
+    "image": "/images/blog/best-female-podcasters-india-scorecard.webp",
+    "imageAlt": "Top female podcasters India \u2013 inspiring Indian women podcast hosts sharing meaningful conversations",
+    "imageTitle": "Top 10 Female Podcasters in India You Should Follow",
+    "imageCaption": "Top female podcasters India \u2013 inspiring Indian women podcast hosts sharing meaningful conversations",
+    "seoFocus": "Top Female Podcasters India, Top 10 Female Podcasters in India, Harshita Dagha, Navya Naveli Nanda, Aabha Bakaya",
+    "city": "National & Mumbai (BKC)",
+    "author": {
+      "name": "Harshita Dagha",
+      "role": "Podcast Host | Branding & PR Strategist | Founder, Beingblahblah",
+      "avatar": "/images/harshita-avatar-main.jpg",
+      "bio": "Harshita Dagha Maisheri is a Mumbai-based branding expert, PR strategist, podcast host, Generative Engine Optimization (GEO) specialist, and celebrity marketing professional with 16+ years of experience across brand visibility, celebrity marketing, digital PR, and business storytelling at Beingblahblah."
+    },
+    "content": {
+      "intro": "Podcasting has transformed the way people consume information, entertainment and knowledge. From business strategies and entrepreneurship to lifestyle, personal development, relationships and social issues, podcasts provide an engaging platform for exploring different perspectives. In India, the growing popularity of audio and video podcasts has created exciting opportunities for women to share their experiences, expertise and stories with audiences worldwide.\n\nThe increasing interest in top female podcasters India reflects the growing influence of women in digital media. Female podcast hosts are creating conversations that educate, entertain and inspire listeners from different backgrounds. Whether they are interviewing successful entrepreneurs, discussing professional challenges, exploring personal growth or sharing real-life experiences, these women are contributing to the evolution of Indian podcasting.\n\nFor listeners looking to discover the best female podcasters in India, following women with different professional backgrounds and podcasting styles can provide a valuable listening experience. Some focus on business and leadership, while others explore entertainment, wellness, culture and women's empowerment.\n\nIn this article, we explore 10 famous female podcasters in India worth discovering, their areas of interest and what makes their podcasting journeys interesting.",
+      "sections": [
+        {
+          "heading": "Why Are Female Podcasters Becoming Popular in India?",
+          "headingLevel": 2,
+          "paragraphs": [
+            "The Indian podcasting industry has evolved significantly with the growth of smartphones, video-sharing platforms and digital streaming services. Audiences are increasingly interested in long-form conversations that offer more depth than traditional short-form content. Podcasts allow listeners to understand different subjects through personal experiences, expert opinions and thoughtful discussions.",
+            "Women are playing an important role in this transformation by introducing diverse subjects and perspectives. Female hosts are creating platforms where entrepreneurs, celebrities, professionals, artists and everyday individuals can share their journeys. These conversations help audiences discover new ideas and understand experiences beyond their immediate surroundings.",
+            "Another reason behind the growing popularity of women-led podcasts is their ability to build relatable connections with audiences. Listeners often appreciate conversations that address career development, confidence, relationships, financial independence, mental well-being and professional growth."
+          ]
+        },
+        {
+          "heading": "What Makes a Female Podcaster Worth Following?",
+          "headingLevel": 2,
+          "paragraphs": [
+            "A memorable podcast host brings more than a microphone and a list of questions. The ability to research topics, communicate naturally, listen carefully and encourage meaningful conversations makes a podcast valuable.",
+            "Some important qualities include:"
+          ],
+          "bullets": [
+            "Authentic communication: Sharing conversations that feel natural, relatable and engaging.",
+            "Knowledge and preparation: Understanding the subject and asking relevant questions.",
+            "Guest diversity: Featuring people with different professional and personal experiences.",
+            "Consistent content: Publishing useful episodes and maintaining audience engagement."
+          ]
+        },
+        {
+          "heading": "Top 10 Female Podcasters in India You Should Follow",
+          "headingLevel": 2,
+          "paragraphs": [
+            "The following selection highlights women associated with Indian podcasting across business, entertainment, leadership, personal development and lifestyle. It is an editorial selection, not an official popularity ranking. Their inclusion reflects the variety of conversations available to Indian podcast audiences.",
+            "### 1. Harshita Dagha \u2013 Business, Branding and Leadership",
+            "Harshita Dagha is an Indian podcast host, branding professional, PR strategist and TEDx speaker known for her interest in meaningful conversations around business, entrepreneurship, branding and professional development. Through her platform, she brings together experts, founders, entrepreneurs and professionals to discuss their experiences and share practical knowledge.",
+            "Her podcasting approach focuses on exploring the stories behind professional achievements. Instead of limiting conversations to introductions and accomplishments, discussions can explore challenges, decision-making, industry experiences and the lessons people gain throughout their careers.",
+            "Through The Harshita Dagha Show and Being Blah Blah, she aims to create conversations that offer value to entrepreneurs, professionals, emerging business owners and individuals interested in personal branding.",
+            "**Why follow Harshita Dagha?**",
+            "- Discover conversations around entrepreneurship and business development.",
+            "- Learn about branding, public relations and professional visibility.",
+            "- Explore experiences shared by founders and industry professionals.",
+            "- Gain perspectives on leadership, career development and business growth.",
+            "Her work makes her a relevant name for listeners interested in business-focused Indian women podcast hosts.",
+            "### 2. Navya Naveli Nanda \u2013 Women's Voices and Generational Conversations",
+            "Navya Naveli Nanda gained attention in Indian podcasting through What the Hell Navya. The show features conversations involving Navya and members of her family, including Jaya Bachchan and Shweta Bachchan Nanda.",
+            "The podcast explores subjects related to relationships, family experiences, women's perspectives, generational differences and social expectations. Its conversational approach creates opportunities to discuss how attitudes and experiences can differ between generations.",
+            "One of the interesting aspects of the show is the involvement of multiple generations of women. Their discussions offer listeners different viewpoints on subjects that are relevant to everyday life.",
+            "**Why follow Navya Naveli Nanda?**",
+            "- Explore conversations about women's experiences.",
+            "- Understand generational perspectives.",
+            "- Discover discussions around family and relationships.",
+            "- Listen to personal stories and opinions on contemporary issues.",
+            "### 3. Aabha Bakaya \u2013 Entrepreneurship and Women in Leadership",
+            "Aabha Bakaya is known for her work in business journalism and entrepreneurship-focused conversations. Through Ladies Who Lead with Aabha Bakaya, she creates a platform for discussing women's achievements, professional experiences and leadership journeys.",
+            "Her podcast is particularly relevant to people interested in entrepreneurship, business leadership and career development. Conversations with women professionals and business leaders provide insight into the opportunities and challenges involved in building successful careers.",
+            "The show also highlights the importance of representation and visibility for women across different industries.",
+            "**Why follow Aabha Bakaya?**",
+            "- Discover inspiring professional journeys.",
+            "- Learn about entrepreneurship and leadership.",
+            "- Explore conversations about women in business.",
+            "- Understand different approaches to professional success.",
+            "### 4. Stutee Ghosh \u2013 Entertainment and Meaningful Conversations",
+            "Stutee Ghosh is an Indian media personality and radio professional associated with The Super Womaniya Show. Her work focuses on conversations that celebrate women, their achievements, experiences and contributions.",
+            "Her background in radio and media supports an engaging conversational style. The show explores stories of women from different professional and personal backgrounds, bringing attention to their journeys and perspectives.",
+            "Listeners interested in entertainment, culture, women's achievements and inspiring personalities can find value in this style of podcasting.",
+            "**Why follow Stutee Ghosh?**",
+            "- Discover conversations celebrating women's achievements.",
+            "- Explore stories from different industries.",
+            "- Listen to engaging interviews and personal experiences.",
+            "- Gain inspiration from women making meaningful contributions.",
+            "### 5. Smriti Notani \u2013 Personal Stories and Real Conversations",
+            "Smriti Notani is associated with Keeping It Real With Smriti Notani, a podcast built around conversations and experiences. The show's approach centres on exploring personal perspectives and discussing subjects that connect with everyday audiences.",
+            "Authentic storytelling is an important part of successful podcasting. Conversations that allow guests to speak openly about their journeys can help listeners understand the experiences behind public personalities and professional achievements.",
+            "For audiences who enjoy personality-led interviews and discussions that explore real-life experiences, this podcast offers an interesting format.",
+            "**Why follow Smriti Notani?**",
+            "- Discover personal experiences and perspectives.",
+            "- Explore conversational interviews.",
+            "- Listen to discussions around everyday subjects.",
+            "- Appreciate storytelling beyond conventional media formats.",
+            "### 6. Namita Thapar \u2013 Business, Entrepreneurship and Women's Empowerment",
+            "Namita Thapar is a business leader, entrepreneur and public personality widely recognised for her role as an investor on Shark Tank India. Her public discussions and digital content frequently explore entrepreneurship, business leadership, professional development and women's empowerment.",
+            "Her experience in the corporate world provides an interesting perspective on business growth, decision-making and leadership. She is particularly relevant to audiences interested in understanding how businesses operate and how entrepreneurs can approach professional challenges.",
+            "Listeners interested in business-oriented conversations can explore her interviews and digital discussions to learn from her professional experiences.",
+            "**Why follow Namita Thapar?**",
+            "- Understand business leadership and entrepreneurship.",
+            "- Explore discussions about professional development.",
+            "- Discover perspectives on women's participation in business.",
+            "- Learn about business challenges and opportunities.",
+            "### 7. Sakshi Shivdasani \u2013 Entertainment, Lifestyle and Pop Culture",
+            "Sakshi Shivdasani is a digital creator and podcast personality known for her humorous, candid and relatable approach to conversations. Alongside Naina Bhan, she is associated with The Internet Said So, a conversational podcast that explores internet culture, entertainment and interesting everyday topics.",
+            "Her style appeals to audiences who enjoy informal discussions, humour and contemporary pop-culture references. The podcast format allows conversations to move naturally between trending subjects and personal observations.",
+            "Her work represents the entertainment-focused side of India's evolving podcast ecosystem.",
+            "**Why follow Sakshi Shivdasani?**",
+            "- Enjoy light-hearted conversations and humour.",
+            "- Explore internet culture and entertainment.",
+            "- Discover relatable discussions.",
+            "- Experience an informal and engaging podcast format.",
+            "### 8. Naina Bhan \u2013 Digital Culture and Contemporary Conversations",
+            "Naina Bhan is an actor, content creator and podcast personality associated with The Internet Said So, alongside Sakshi Shivdasani. Her conversational approach contributes to discussions around popular culture, internet trends and everyday experiences.",
+            "The podcast offers a format that connects with younger audiences who enjoy unfiltered discussions and humorous observations. It demonstrates how digital creators can build a strong connection with listeners through personality-driven content.",
+            "Naina's presence in the podcasting space also reflects the growing relationship between digital entertainment, social media and long-form conversations.",
+            "**Why follow Naina Bhan?**",
+            "- Explore contemporary digital culture.",
+            "- Enjoy conversations about internet trends.",
+            "- Discover entertainment-related discussions.",
+            "- Listen to engaging conversations with a modern perspective.",
+            "### 9. Anuradha S. Goyal \u2013 Books, Travel and Cultural Exploration",
+            "Anuradha S. Goyal is a writer and travel enthusiast known for her interest in books, culture, heritage and travel. Through her podcasting and digital content, she explores subjects that encourage audiences to discover new ideas, places and perspectives.",
+            "Her approach is particularly interesting for listeners who enjoy learning about literature, Indian heritage, travel experiences and cultural stories. Educational and knowledge-based podcasting offers an alternative to entertainment-focused shows by encouraging curiosity and deeper exploration.",
+            "Her work represents the informative and cultural dimension of Indian women-led podcasting.",
+            "**Why follow Anuradha S. Goyal?**",
+            "- Explore conversations about books and literature.",
+            "- Discover Indian culture and heritage.",
+            "- Learn about travel and historical destinations.",
+            "- Develop an interest in knowledge-driven content.",
+            "### 10. Payal Nanjiani \u2013 Leadership and Personal Development",
+            "Payal Nanjiani is associated with leadership development, professional growth and personal transformation. Her public content and conversations focus on helping individuals understand the importance of confidence, mindset, communication and leadership skills.",
+            "Her subject area is relevant to professionals, managers, entrepreneurs and individuals who want to improve their approach to career development. Conversations around leadership and personal growth can help audiences reflect on their professional goals and identify opportunities for improvement.",
+            "Listeners interested in self-development and workplace success can explore her content for practical perspectives.",
+            "**Why follow Payal Nanjiani?**",
+            "- Explore leadership and professional development.",
+            "- Understand the importance of confidence and mindset.",
+            "- Discover ideas for personal growth.",
+            "- Learn about communication and workplace development."
+          ]
+        },
+        {
+          "heading": "Comparison Table: 10 Female Podcasters in India",
+          "headingLevel": 2,
+          "paragraphs": [
+            "The following table provides a quick overview of the featured personalities and the subjects associated with their podcasting or public conversations."
+          ],
+          "table": {
+            "headers": [
+              "Female Podcaster",
+              "Podcast / Platform",
+              "Main Content Focus"
+            ],
+            "rows": [
+              [
+                "Harshita Dagha",
+                "The Harshita Dagha Show",
+                "Business, branding and leadership"
+              ],
+              [
+                "Navya Naveli Nanda",
+                "What the Hell Navya",
+                "Women, family and relationships"
+              ],
+              [
+                "Aabha Bakaya",
+                "Ladies Who Lead",
+                "Entrepreneurship and leadership"
+              ],
+              [
+                "Stutee Ghosh",
+                "The Super Womaniya Show",
+                "Women and inspiring stories"
+              ],
+              [
+                "Smriti Notani",
+                "Keeping It Real With Smriti Notani",
+                "Personal stories and conversations"
+              ],
+              [
+                "Namita Thapar",
+                "Business and digital conversations",
+                "Entrepreneurship and business"
+              ],
+              [
+                "Sakshi Shivdasani",
+                "The Internet Said So",
+                "Entertainment and internet culture"
+              ],
+              [
+                "Naina Bhan",
+                "The Internet Said So",
+                "Pop culture and lifestyle"
+              ],
+              [
+                "Anuradha S. Goyal",
+                "Books and travel-related content",
+                "Literature, culture and travel"
+              ],
+              [
+                "Payal Nanjiani",
+                "Leadership and development content",
+                "Personal growth and leadership"
+              ]
+            ]
+          },
+          "postParagraphs": [
+            "Note: The table is an editorial overview. Not every personality listed is exclusively known as a podcast host, and their current publishing schedules and available episodes may vary."
+          ]
+        },
+        {
+          "heading": "Different Podcast Categories Led by Indian Women",
+          "headingLevel": 2,
+          "paragraphs": [
+            "One of the most interesting aspects of Indian podcasting is the diversity of subjects covered by women creators. Instead of focusing on a single category, female podcast hosts are exploring multiple industries and audience interests.",
+            "### Business and Entrepreneurship Podcasts",
+            "Business podcasts help listeners understand entrepreneurship, startup development, branding, leadership and professional decision-making. They provide opportunities to hear directly from founders, investors and experienced professionals.",
+            "Harshita Dagha and Aabha Bakaya are relevant names for listeners interested in business-oriented conversations. Their content areas offer perspectives on professional journeys, leadership and the realities of building businesses.",
+            "### Lifestyle and Entertainment Podcasts",
+            "Lifestyle and entertainment podcasts cover popular culture, relationships, personal experiences, celebrities and everyday discussions. Their informal presentation makes them accessible to audiences looking for engaging content.",
+            "Shows associated with Navya Naveli Nanda, Sakshi Shivdasani and Naina Bhan demonstrate different approaches to entertainment and personality-led conversations.",
+            "### Women Empowerment and Leadership Podcasts",
+            "Women-focused podcasts create space for discussing professional opportunities, confidence, financial independence, leadership and social expectations. These discussions can encourage listeners to understand challenges and recognise opportunities for personal and professional development.",
+            "Podcasts featuring women entrepreneurs, corporate leaders and public personalities can be particularly useful for young professionals and aspiring business owners.",
+            "### Personal Development and Educational Podcasts",
+            "Educational and personal development podcasts explore subjects such as communication, productivity, career planning, culture, literature and mindset. These shows provide opportunities to learn while travelling, exercising or completing everyday activities.",
+            "For listeners who prefer informative content, choosing podcasts based on subject expertise and the quality of guest conversations can make the listening experience more rewarding."
+          ]
+        },
+        {
+          "heading": "How to Choose the Best Female Podcasters in India for Your Interests?",
+          "headingLevel": 2,
+          "paragraphs": [
+            "Finding the right podcast depends on what you want to learn, discover or experience. The best female podcasters in India for one listener may not necessarily be the right choice for someone with different interests.",
+            "Before following a podcast, consider its subject, presentation style, host experience and the usefulness of its episodes.",
+            "Here are four important factors to consider:"
+          ],
+          "bullets": [
+            "1. Identify your preferred category: Decide whether you enjoy business, entrepreneurship, entertainment, lifestyle, relationships, education or personal development.",
+            "2. Explore previous episodes: Listen to a few episodes to understand the host's communication style and the quality of discussions.",
+            "3. Evaluate the guests: Look for meaningful conversations with people who have relevant experience or knowledge.",
+            "4. Check publishing consistency: Follow shows that provide regular updates and maintain a clear content direction."
+          ]
+        },
+        {
+          "heading": "The Growing Influence of Women in India's Podcasting Industry",
+          "headingLevel": 2,
+          "paragraphs": [
+            "Women are increasingly contributing to India's digital content ecosystem as podcast hosts, producers, interviewers, entrepreneurs and independent creators. Podcasting allows them to develop their own platforms without depending entirely on conventional media channels.",
+            "One significant development is the growing popularity of video podcasts. Audiences can now watch interviews, understand facial expressions and discover short video clips from longer conversations. This makes podcast content accessible across different digital platforms and audience preferences.",
+            "Another important development is the increasing focus on specialised content. Instead of creating general discussions for everyone, many hosts are concentrating on particular subjects such as business, wellness, finance, education and professional development. This approach allows them to build communities around shared interests.",
+            "As the industry continues to develop, women-led podcasts can play an important role in promoting knowledge-sharing, professional visibility and diverse storytelling throughout India."
+          ]
+        },
+        {
+          "heading": "Why Follow Harshita Dagha and The Harshita Dagha Show?",
+          "headingLevel": 2,
+          "paragraphs": [
+            "Among the famous female podcasters in India, Harshita Dagha offers a business-focused approach for audiences interested in entrepreneurship, branding, leadership and professional storytelling.",
+            "Through The Harshita Dagha Show, listeners can discover conversations with entrepreneurs, founders, industry professionals and subject-matter experts. The discussions provide an opportunity to explore business journeys, professional experiences, challenges and practical insights.",
+            "Her work through Being Blah Blah also connects podcasting with brand storytelling, public relations and digital visibility. This makes her platform relevant to professionals and businesses looking to understand how meaningful conversations can contribute to personal branding and industry recognition.",
+            "**What Can Listeners Explore?**"
+          ],
+          "bullets": [
+            "Business and entrepreneurship conversations.",
+            "Expert perspectives on branding and public relations.",
+            "Leadership and professional development discussions.",
+            "Personal experiences and industry insights."
+          ],
+          "postParagraphs": [
+            "Whether you are an entrepreneur, working professional, content creator or someone interested in learning from experienced people, exploring The Harshita Dagha Show can introduce you to informative conversations across different industries.",
+            "Visit [harshitadagha.in](https://www.harshitadagha.in/) to explore more about Harshita Dagha, her podcasting work and available conversations."
+          ]
+        }
+      ],
+      "conclusionHeading": "Conclusion: Discover the Top Female Podcasters India Has to Offer",
+      "conclusion": "The Indian podcasting industry is becoming more diverse, informative and accessible. Women are creating meaningful platforms that bring together business knowledge, entertainment, cultural exploration, personal development and real-life experiences.\n\nThe top female podcasters India has to offer represent different backgrounds, communication styles and areas of expertise. From Harshita Dagha's business-focused conversations and Aabha Bakaya's leadership discussions to Navya Naveli Nanda's generational perspectives and the entertainment-focused content of Sakshi Shivdasani and Naina Bhan, there is something for different types of listeners.\n\nIf you are searching for the best female podcasters in India, start by exploring different categories and identifying the voices that match your interests. Follow their latest episodes, discover new perspectives and make podcasts part of your regular learning and entertainment routine.\n\nFor meaningful conversations around entrepreneurship, branding, leadership and professional growth, explore The Harshita Dagha Show at [harshitadagha.in](https://www.harshitadagha.in/)."
+    },
+    "faqs": [
+      {
+        "question": "Who are the top female podcasters in India?",
+        "answer": "Some notable women associated with Indian podcasting include Harshita Dagha, Navya Naveli Nanda, Aabha Bakaya, Stutee Ghosh, Smriti Notani, Namita Thapar, Sakshi Shivdasani, Naina Bhan, Anuradha S. Goyal and Payal Nanjiani. They represent different areas, including business, entertainment, leadership and personal development."
+      },
+      {
+        "question": "Who are the best female podcasters in India for business discussions?",
+        "answer": "Listeners interested in business, entrepreneurship, branding and leadership can explore Harshita Dagha and Aabha Bakaya. Their content areas include professional experiences, leadership journeys and business-related conversations."
+      },
+      {
+        "question": "Which Indian female podcasters focus on women's empowerment?",
+        "answer": "Several women-led podcasts explore women's experiences, professional achievements, leadership and social issues. Shows such as Ladies Who Lead and The Super Womaniya Show are relevant starting points."
+      },
+      {
+        "question": "Which female podcasters in India create entertainment content?",
+        "answer": "Navya Naveli Nanda, Sakshi Shivdasani and Naina Bhan are associated with conversational formats that explore family experiences, entertainment, internet culture and contemporary subjects."
+      },
+      {
+        "question": "Why are female podcasters becoming popular in India?",
+        "answer": "Female podcasters are gaining attention because they offer diverse perspectives, authentic storytelling, expert discussions and relatable experiences. The growth of digital platforms has also made podcasts easier to discover and access."
+      },
+      {
+        "question": "Where can I listen to Indian female podcasters?",
+        "answer": "You can explore podcasts through platforms such as YouTube, Spotify and Apple Podcasts, depending on where individual shows publish their episodes. Many creators also share podcast updates and video clips through their websites and social media accounts."
+      },
+      {
+        "question": "What topics do famous female podcasters in India discuss?",
+        "answer": "Popular subject areas include entrepreneurship, leadership, business, lifestyle, relationships, entertainment, women's empowerment, culture, personal development and professional growth."
+      },
+      {
+        "question": "Is podcasting a good career option for women in India?",
+        "answer": "Yes. Podcasting can offer opportunities in content creation, media, education, entertainment, business communication and personal branding. Success generally depends on consistent publishing, audience understanding, content quality and a clear subject focus."
+      },
+      {
+        "question": "Who is Harshita Dagha?",
+        "answer": "Harshita Dagha is an Indian podcast host, TEDx speaker, branding professional and PR strategist. She hosts The Harshita Dagha Show and creates conversations around business, entrepreneurship, branding, leadership and professional development."
+      },
+      {
+        "question": "How can I discover new Indian women podcast hosts?",
+        "answer": "You can discover new hosts by exploring podcast categories, searching for specific subjects, following recommendations on streaming platforms and watching interviews featuring professionals and creators from different industries."
+      },
+      {
+        "question": "What should I look for before following a female podcast host?",
+        "answer": "Consider the relevance of the subject, the host's experience, guest quality, presentation style, consistency and whether the conversations offer useful information or entertainment."
+      },
+      {
+        "question": "Why should entrepreneurs follow business-focused female podcasters?",
+        "answer": "Business-focused podcasts can introduce entrepreneurs to different business models, leadership experiences, marketing ideas, professional challenges and practical lessons shared by experienced founders and industry professionals."
+      }
+    ]
+  },
+
+  {
+    "id": "top-female-podcasters-india-inspiring-women",
     "title": "Top Female Podcasters India: Inspiring Women Creating Powerful Conversations",
     "metaTitle": "Top Female Podcasters India | Harshita Dagha",
     "metaDescription": "Discover the top female podcasters India has to offer. Explore Harshita Dagha's inspiring podcasts on business, leadership, branding and entrepreneurship.",

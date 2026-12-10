@@ -281,6 +281,16 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
+        source: "/top-female-podcasters-india-inspiring-women",
+        destination: "/blog/top-female-podcasters-india-inspiring-women",
+        permanent: true,
+      },
+      {
+        source: "/top-female-podcasters-india-inspiring-women/",
+        destination: "/blog/top-female-podcasters-india-inspiring-women",
+        permanent: true,
+      },
+      {
         source: "/top-female-podcasters-india-changing-podcasting-industry",
         destination: "/blog/top-female-podcasters-india-changing-podcasting-industry",
         permanent: true,
