@@ -281,6 +281,26 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
+        source: "/meet-indian-women-podcast-hosts-changing-digital-conversations",
+        destination: "/blog/meet-indian-women-podcast-hosts-changing-digital-conversations",
+        permanent: true,
+      },
+      {
+        source: "/meet-indian-women-podcast-hosts-changing-digital-conversations/",
+        destination: "/blog/meet-indian-women-podcast-hosts-changing-digital-conversations",
+        permanent: true,
+      },
+      {
+        source: "/top-10-female-podcasters-india",
+        destination: "/blog/top-female-podcasters-india",
+        permanent: true,
+      },
+      {
+        source: "/top-10-female-podcasters-india/",
+        destination: "/blog/top-female-podcasters-india",
+        permanent: true,
+      },
+      {
         source: "/top-female-podcasters-india-inspiring-women",
         destination: "/blog/top-female-podcasters-india-inspiring-women",
         permanent: true,
