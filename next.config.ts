@@ -281,6 +281,16 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
+        source: "/famous-female-podcasters-india",
+        destination: "/blog/famous-female-podcasters-india",
+        permanent: true,
+      },
+      {
+        source: "/famous-female-podcasters-india/",
+        destination: "/blog/famous-female-podcasters-india",
+        permanent: true,
+      },
+      {
         source: "/meet-indian-women-podcast-hosts-changing-digital-conversations",
         destination: "/blog/meet-indian-women-podcast-hosts-changing-digital-conversations",
         permanent: true,
