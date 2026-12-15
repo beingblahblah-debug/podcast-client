@@ -281,6 +281,16 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
+        source: "/choose-right-female-podcast-host-for-your-brand",
+        destination: "/blog/choose-right-female-podcast-host-for-your-brand",
+        permanent: true,
+      },
+      {
+        source: "/choose-right-female-podcast-host-for-your-brand/",
+        destination: "/blog/choose-right-female-podcast-host-for-your-brand",
+        permanent: true,
+      },
+      {
         source: "/famous-female-podcasters-india",
         destination: "/blog/famous-female-podcasters-india",
         permanent: true,
