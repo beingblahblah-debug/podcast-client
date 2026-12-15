@@ -61,9 +61,9 @@ export const ARTICLES: Article[] = [
   {
     "id": "choose-right-female-podcast-host-for-your-brand",
     "title": "How to Choose the Right Female Podcast Host for Your Brand?",
-    "metaTitle": "Meta Title: Female Podcast Host India: Choose the Right Host for Your Brand",
+    "metaTitle": "Female Podcast Host India: Choose the Right Host for Your Brand",
     "metaDescription": "Looking for a female podcast host in India? Discover how to choose the right host for your brand, engage audiences and build credibility.",
-    "ogTitle": "Meta Title: Female Podcast Host India: Choose the Right Host for Your Brand",
+    "ogTitle": "Female Podcast Host India: Choose the Right Host for Your Brand",
     "ogDescription": "Looking for a female podcast host in India? Discover how to choose the right host for your brand, engage audiences and build credibility.",
     "category": "Podcasting & Creator Leadership",
     "date": "December 15, 2026",
