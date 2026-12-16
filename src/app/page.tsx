@@ -29,14 +29,16 @@ import GeoFaqSection from "@/components/GeoFaqSection";
 import { REELS } from "@/data/reels";
 
 export const metadata: Metadata = {
-  title: "Beingblahblah | Branding, Public Relations, Digital PR & Media Company",
-  description: "Beingblahblah is a branding, public relations, digital marketing, media and brand visibility company helping businesses, founders and brands build recognition, authority and audience trust.",
+  title: {
+    absolute: "Beingblahblah | Branding, PR, Digital Media & Podcast Company — Harshita Dagha",
+  },
+  description: "Beingblahblah is a branding, public relations, digital marketing, media and podcast company founded by Harshita Dagha Maisheri in Mumbai. Building brands, creating influence, and making stories matter.",
   alternates: {
     canonical: "https://www.harshitadagha.in",
   },
   openGraph: {
-    title: "Beingblahblah | Branding, Public Relations, Digital PR & Media Company",
-    description: "Beingblahblah is a branding, public relations, digital marketing, media and brand visibility company helping businesses, founders and brands build recognition, authority and audience trust.",
+    title: "Beingblahblah | Branding, PR, Digital Media & Podcast Company — Harshita Dagha",
+    description: "Beingblahblah is a branding, public relations, digital marketing, media and podcast company founded by Harshita Dagha Maisheri in Mumbai.",
     url: "https://www.harshitadagha.in",
     type: "website",
   },

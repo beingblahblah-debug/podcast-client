@@ -324,6 +324,15 @@ export default function Footer() {
                   Be a Guest on the Show
                 </Link>
               </li>
+              <li>
+                <Link 
+                  href="/top-female-podcasters"
+                  className="text-zinc-400 hover:text-white transition-colors flex items-center gap-2"
+                >
+                  <span className="w-2 h-2 rounded-full bg-[#d89ba4]" />
+                  Top Female Podcasters India
+                </Link>
+              </li>
             </ul>
           </div>
 

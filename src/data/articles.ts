@@ -1498,7 +1498,7 @@ export const ARTICLES: Article[] = [
   {
     "id": "top-female-podcasters-india-inspiring-women",
     "title": "Top Female Podcasters India: Inspiring Women Creating Powerful Conversations",
-    "metaTitle": "Top Female Podcasters India | Harshita Dagha",
+    "metaTitle": "Top Female Podcasters India: Inspiring Women & Shows",
     "metaDescription": "Discover the top female podcasters India has to offer. Explore Harshita Dagha's inspiring podcasts on business, leadership, branding and entrepreneurship.",
     "ogTitle": "Top Female Podcasters India | Harshita Dagha",
     "ogDescription": "Discover the top female podcasters India has to offer. Explore Harshita Dagha's inspiring podcasts on business, leadership, branding and entrepreneurship.",
@@ -1625,7 +1625,7 @@ export const ARTICLES: Article[] = [
   {
     "id": "top-female-podcasters-india-changing-podcasting-industry",
     "title": "Top Female Podcasters India: Inspiring Voices Changing the Podcasting Industry",
-    "metaTitle": "Top Female Podcasters India | Harshita Dagha",
+    "metaTitle": "Top Female Podcasters India: Voices Changing Podcasting",
     "metaDescription": "Explore the world of top female podcasters India and discover how women are shaping conversations through storytelling, leadership and inspiring ideas.",
     "ogTitle": "Top Female Podcasters India | Harshita Dagha",
     "ogDescription": "Explore the world of top female podcasters India and discover how women are shaping conversations through storytelling, leadership and inspiring ideas.",
@@ -1743,7 +1743,7 @@ export const ARTICLES: Article[] = [
   {
     "id": "top-female-podcasters-india-meaningful-conversations",
     "title": "Top Female Podcasters India: Inspiring Voices Creating Meaningful Conversations",
-    "metaTitle": "Top Female Podcasters India | Harshita Dagha",
+    "metaTitle": "Top Female Podcasters India: Meaningful Conversations",
     "metaDescription": "Discover the top female podcasters India has to offer. Explore Harshita Dagha's inspiring conversations on business, leadership, branding and growth.",
     "ogTitle": "Top Female Podcasters India | Harshita Dagha",
     "ogDescription": "Discover the top female podcasters India has to offer. Explore Harshita Dagha's inspiring conversations on business, leadership, branding and growth.",
@@ -1874,7 +1874,7 @@ export const ARTICLES: Article[] = [
   {
     "id": "top-female-podcasters-in-india",
     "title": "Top Female Podcasters in India: Inspiring Voices Shaping Modern Conversations",
-    "metaTitle": "Top Female Podcasters in India | Harshita Dagha",
+    "metaTitle": "Top Female Podcasters in India (2026) | Voices & Guide",
     "metaDescription": "Explore the evolving world of female podcasting in India, where inspiring voices, meaningful conversations and fresh perspectives create impact.",
     "ogTitle": "Top Female Podcasters in India | Harshita Dagha",
     "ogDescription": "Explore the evolving world of female podcasting in India, where inspiring voices, meaningful conversations and fresh perspectives create impact.",
@@ -2149,7 +2149,7 @@ export const ARTICLES: Article[] = [
   {
     "id": "top-female-podcasters-india-transforming-podcasting",
     "title": "Top Female Podcasters India: Inspiring Women Transforming Podcasting",
-    "metaTitle": "Top Female Podcasters India | Harshita Dagha",
+    "metaTitle": "Top Female Podcasters India: Women Transforming Media",
     "metaDescription": "Explore the top female podcasters India, discover Harshita Dagha's inspiring podcast journey, and experience meaningful conversations on business, leadership and personal growth.",
     "ogTitle": "Top Female Podcasters India | Harshita Dagha",
     "ogDescription": "Explore the top female podcasters India, discover Harshita Dagha's inspiring podcast journey, and experience meaningful conversations on business, leadership and personal growth.",
@@ -3779,7 +3779,7 @@ export const ARTICLES: Article[] = [
   {
     "id": "top-female-podcasters-in-india-making-a-difference",
     "title": "Top Female Podcasters in India: Inspiring Voices Making a Difference",
-    "metaTitle": "Top Female Podcasters in India | Harshita Dagha",
+    "metaTitle": "Top Female Podcasters in India Making an Impact (2026)",
     "metaDescription": "Explore the top female podcasters in India and discover how Harshita Dagha is transforming podcasting through inspiring interviews, business insights and meaningful conversations.",
     "ogTitle": "Top Female Podcasters in India | Harshita Dagha",
     "ogDescription": "Explore the top female podcasters in India and discover how Harshita Dagha is transforming podcasting through inspiring interviews, business insights and meaningful conversations.",
