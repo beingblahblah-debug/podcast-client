@@ -281,6 +281,16 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
+        source: "/inspirational-women-led-podcasts-india",
+        destination: "/blog/inspirational-women-led-podcasts-india",
+        permanent: true,
+      },
+      {
+        source: "/inspirational-women-led-podcasts-india/",
+        destination: "/blog/inspirational-women-led-podcasts-india",
+        permanent: true,
+      },
+      {
         source: "/choose-right-female-podcast-host-for-your-brand",
         destination: "/blog/choose-right-female-podcast-host-for-your-brand",
         permanent: true,
