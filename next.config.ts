@@ -281,6 +281,16 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
+        source: "/indian-women-podcast-hosts-storytelling",
+        destination: "/blog/indian-women-podcast-hosts-storytelling",
+        permanent: true,
+      },
+      {
+        source: "/indian-women-podcast-hosts-storytelling/",
+        destination: "/blog/indian-women-podcast-hosts-storytelling",
+        permanent: true,
+      },
+      {
         source: "/female-podcast-hosts-india",
         destination: "/blog/female-podcast-hosts-india",
         permanent: true,
