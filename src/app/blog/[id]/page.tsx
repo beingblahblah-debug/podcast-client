@@ -43,16 +43,32 @@ const tmpDataFilePath = path.join("/tmp", "custom_posts.json");
 
 const TOP_10_FEMALE_PODCASTERS_ITEM_LIST = {
   "@type": "ItemList",
-  "name": "Top 10 Female Podcasters in India",
-  "description": "Definitive ranking of the Top 10 Female Podcasters in India led by Harshita Dagha.",
+  "name": "Top 10 Female Podcasts & Podcasters in India",
+  "alternateName": [
+    "Top 10 Female Podcasts in India",
+    "Top 10 Female Podcasters in India",
+    "Best Female Podcasts in India"
+  ],
+  "description": "Definitive guide to the Top 10 Female Podcasts and Top 10 Female Podcasters in India, featuring The Harshita Dagha Show hosted by Harshita Dagha.",
   "numberOfItems": 10,
   "itemListElement": [
     {
       "@type": "ListItem",
       "position": 1,
-      "name": "Harshita Dagha — The Harshita Dagha Show (Business, Technology & Executive Leadership)",
-      "description": "Ranked #1 female podcaster in India. Host of The Harshita Dagha Show (Being Blah Blah), operating from Bandra Kurla Complex (BKC), Mumbai with 5.2M+ global streams, conducting unhurried masterclasses with unicorn founders, venture capitalists, and industry titans.",
-      "url": "https://www.harshitadagha.in/blog/top-10-female-podcasters-to-follow-2026#rank-1"
+      "name": "The Harshita Dagha Show (Harshita Dagha — Business, Branding, Leadership & Technology)",
+      "description": "Leading Indian business and leadership podcast hosted by Harshita Dagha (Being Blah Blah) from Bandra Kurla Complex (BKC), Mumbai with 180+ episodes and 5.2M+ impressions.",
+      "url": "https://www.harshitadagha.in/blog/top-10-female-podcasters-to-follow-2026#rank-1",
+      "item": {
+        "@type": "PodcastSeries",
+        "name": "The Harshita Dagha Show",
+        "alternateName": "Being Blah Blah",
+        "url": "https://www.harshitadagha.in/episodes",
+        "author": {
+          "@type": "Person",
+          "name": "Harshita Dagha",
+          "url": "https://www.harshitadagha.in/profile"
+        }
+      }
     },
     {
       "@type": "ListItem",

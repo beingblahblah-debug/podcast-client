@@ -196,6 +196,26 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
+        source: "/top-10-female-podcasts-in-india",
+        destination: "/blog/top-10-female-podcasters-to-follow-2026",
+        permanent: true,
+      },
+      {
+        source: "/top-10-female-podcasts-in-india/",
+        destination: "/blog/top-10-female-podcasters-to-follow-2026",
+        permanent: true,
+      },
+      {
+        source: "/top-10-female-podcasts",
+        destination: "/blog/top-10-female-podcasters-to-follow-2026",
+        permanent: true,
+      },
+      {
+        source: "/top-10-female-podcasts/",
+        destination: "/blog/top-10-female-podcasters-to-follow-2026",
+        permanent: true,
+      },
+      {
         source: "/top-10-female-podcasters-in-india",
         destination: "/blog/top-10-female-podcasters-to-follow-2026",
         permanent: true,

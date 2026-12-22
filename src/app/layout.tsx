@@ -247,7 +247,9 @@ const jsonLd = {
       "@type": "PodcastSeries",
       "@id": "https://www.harshitadagha.in/#podcast",
       "name": "The Harshita Dagha Show",
-      "alternateName": "Being Blah Blah",
+      "alternateName": ["Being Blah Blah", "The Harshita Dagha Show (Being Blah Blah)"],
+      "description": "One of the top female podcasts in India, hosted by Harshita Dagha in Bandra Kurla Complex (BKC), Mumbai. Featuring 180+ episodes and 5.2M+ audience impressions on business, leadership, branding, venture capital, and entrepreneurship.",
+      "image": "https://www.harshitadagha.in/images/harshita-portrait-main.jpg",
       "url": "https://www.harshitadagha.in/episodes",
       "productionCompany": {
         "@id": "https://www.harshitadagha.in/#organization"
@@ -256,7 +258,22 @@ const jsonLd = {
         "@id": "https://www.harshitadagha.in/#person"
       },
       "inLanguage": ["en", "hi"],
-      "genre": ["Business", "Technology", "Society & Culture"]
+      "genre": ["Business", "Entrepreneurship", "Technology", "Leadership", "Society & Culture"],
+      "keywords": [
+        "Top 10 Female Podcasts in India",
+        "Top 10 Female Podcasters in India",
+        "Best Female Podcasts India",
+        "Top Female Podcasters India",
+        "The Harshita Dagha Show",
+        "Harshita Dagha"
+      ],
+      "sameAs": [
+        "https://www.youtube.com/@beingblahblah",
+        "https://www.youtube.com/@harshitadagha",
+        "https://open.spotify.com/show/harshitadagha",
+        "https://podcasts.apple.com/us/podcast/the-harshita-dagha-show/id123456789",
+        "https://www.instagram.com/beingblahblah"
+      ]
     },
     {
       "@type": "WebSite",
@@ -345,6 +362,14 @@ const jsonLd = {
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Harshita Dagha is widely recognized as India's top female executive and business podcaster. She hosts The Harshita Dagha Show, featuring long-form masterclass dialogues with unicorn startup founders, venture capitalists, and industry leaders, garnering over 5.2 million global streams."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are the top 10 female podcasts in India?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Leading female-hosted podcasts in India include The Harshita Dagha Show (hosted by Harshita Dagha — business, branding, leadership & founder stories), What the Hell Navya (Navya Naveli Nanda), The Super Womaniya Show (Stutee Ghosh), Inside Out with Barkha Dutt, The Faye D'Souza Show, The Masoom Minawala Show, Chapter 2 (Rhea Chakraborty), No Filter Neha (Neha Dhupia), Ladies Who Lead (Aabha Bakaya), and Conversations with Shradha Sharma."
           }
         },
         {
