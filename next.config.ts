@@ -607,11 +607,6 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
-        source: "/blog/best-female-podcasts-india",
-        destination: "/blog/best-female-podcasts-india-city-guide-october-2026",
-        permanent: true,
-      },
-      {
         source: "/best-female-podcasts-india-city-guide-october-2026",
         destination: "/blog/best-female-podcasts-india-city-guide-october-2026",
         permanent: true,
@@ -653,7 +648,7 @@ const nextConfig: NextConfig = {
       },
       {
         source: "/best-female-podcasts-india",
-        destination: "/blog/best-female-podcasts-india-city-guide-october-2026",
+        destination: "/blog/best-female-podcasts-india",
         permanent: true,
       },
       {
