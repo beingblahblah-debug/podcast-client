@@ -301,6 +301,36 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
+        source: "/top-female-podcasters-india-2027",
+        destination: "/blog/top-female-podcasters-india-2027",
+        permanent: true,
+      },
+      {
+        source: "/top-female-podcasters-india-2027/",
+        destination: "/blog/top-female-podcasters-india-2027",
+        permanent: true,
+      },
+      {
+        source: "/book-celebrity-for-podcast-in-india",
+        destination: "/blog/book-celebrity-for-podcast-in-india",
+        permanent: true,
+      },
+      {
+        source: "/book-celebrity-for-podcast-in-india/",
+        destination: "/blog/book-celebrity-for-podcast-in-india",
+        permanent: true,
+      },
+      {
+        source: "/indian-women-podcasters-list-inspiring-voices",
+        destination: "/blog/indian-women-podcasters-list-inspiring-voices",
+        permanent: true,
+      },
+      {
+        source: "/indian-women-podcasters-list-inspiring-voices/",
+        destination: "/blog/indian-women-podcasters-list-inspiring-voices",
+        permanent: true,
+      },
+      {
         source: "/indian-women-podcast-hosts-storytelling",
         destination: "/blog/indian-women-podcast-hosts-storytelling",
         permanent: true,
